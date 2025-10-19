@@ -1,0 +1,23 @@
+{
+    "name": "yuvigildaaltamirano/app-salon",
+    "description": "App SalonMVC",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Controllers\\": "./controllers",
+            "Model\\": "./models",
+            "Clases\\": "./clases",
+            "MVC\\": "./"
+        }
+    },
+    "authors": [
+        {
+            "name": "Yuvigilda Altamirano",
+            "email": "altamrianoyuvigilda06122001@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.10",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

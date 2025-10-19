@@ -1,0 +1,47 @@
+@use 'base/variables' as v;
+@use 'sass:color' as c;
+@mixin telefono{
+    @media(min-width: v.$telefono){
+        @content;
+    }
+}
+@mixin tablet{
+    @media(min-width: v.$telefono){
+        @content;
+    }
+}
+@mixin desktop{
+    @media(min-width: v.$telefono){
+        @content;
+    }
+}
+
+@mixin boton($bgColor, $colorText){
+    background-color: $bgColor;
+    padding: 1.5rem 4rem;
+    color: $colorText;
+    margin-top: 2rem;
+    font-size: 2rem;
+    font-weight: 400;
+    display: inline-block;
+    border: none;
+    
+    transition-property: background-color;
+    transition-duration: .3s;
+    text-align: center;
+    width: 100%;
+    margin: 5rem 0;
+    @include tablet{
+        width: auto;
+    }
+    &:hover{
+        background-color: c.adjust($bgColor,$lightness: -20%);
+        cursor: pointer;
+    }
+
+}
+@mixin grid($col, $spacing){
+    display: grid;
+    gap: $spacing;
+    grid-template-columns: repeat($col, 1fr);
+}

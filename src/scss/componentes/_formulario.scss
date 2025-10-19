@@ -1,0 +1,27 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.formulario {
+    margin-top: v.$separacion;
+    width: 100%;
+}
+
+.campo {
+    
+    margin-bottom: 2rem;
+
+    label {
+        flex: 0 0 10rem;
+        display: block;
+        margin-bottom: 1rem;
+
+    }
+
+    input {
+
+        width: 100%;
+        border: none;
+        padding: calc(v.$separacion / 4);
+        border-radius: 1rem;
+    }
+}
